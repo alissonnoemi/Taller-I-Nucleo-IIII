@@ -1,1 +1,12 @@
-<p>registro works!</p>
+<form (ngSubmit)="registro(form)" #form="ngForm">
+    <div class="mb-3">
+        <label for="correo" class="form-label">Correo</label>
+        <input type="text" class="form-control" id="correo" name="correo" [(ngModel)]=correo required>
+    </div>
+    <div class="mb-3">
+        <label for="contrasenia" class="form-label">Contraseña</label>
+        <input type="password" class="form-control" id="contrasenia" name="contrasenia" [(ngModel)]=contrasenia required>
+    </div>
+    <button type="submit" class="btn btn-primary">Registrarse</button>
+
+</form>
