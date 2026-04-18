@@ -1,11 +1,16 @@
+filtro: 
+<input type="text" placeholder="Buscar por precio" name="precio" [(ngModel)]=buscar />
+
 @if ( productos | async; as productos ) {
 @for(producto of productos.servicio_medico; track producto){
+@if(producto.info.precio === buscar + " USD"){
 <div class="card">
     <div class="card-header">{{producto.nombre}}</div>
-    <div class="card-body"> <img src={{producto.info.imagen}} width="200px"/> </div>
-    <br/>
-    <button> Agregar </button>
+    <div class="card-body"> <img src={{producto.info.imagen}} width="200px" /> </div>
+    <br />
+    <button (click)="guardar(producto)"> Agregar </button>
     <div class="card-footer">{{producto.info.precio}}</div>
 </div>
+}
 }
 }

@@ -1,0 +1,31 @@
+<div class="container mt-3">
+    <h2>Basic Table</h2>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Ciudad</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+        @for( item of carritoArray; track item){
+            <tr>
+                <td>{{ item.id}}</td>
+                <td>{{ item.nombre}}</td>
+                <td>{{ item.ciudad}}</td>
+                <td>{{ item.precio}}</td>
+                <td>
+                    <button class="btn btn-primary" (click)="eliminarServicio(item.id)">Eliminar</button>
+                    <a [routerLink]="['/detalles', item.id]" class="btn btn-info">Detalle</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+    
+
+    <h3>Total: {{total}} USD</h3>
+</div>

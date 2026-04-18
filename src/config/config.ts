@@ -9,6 +9,7 @@ import { getDatabase } from "firebase/database";
 const firebaseConfig = {
     apiKey: "AIzaSyBDkN1oOurwmnnh0hh1CTtzIFpb8-Xo73E",
     authDomain: "nucleo-iv.firebaseapp.com",
+    databaseURL: "https://nucleo-iv-default-rtdb.firebaseio.com",
     projectId: "nucleo-iv",
     storageBucket: "nucleo-iv.firebasestorage.app",
     messagingSenderId: "353581696045",

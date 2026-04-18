@@ -1,0 +1,11 @@
+<div class="container mt-3">
+    <h2>Editar producto</h2>
+
+    <input [(ngModel)]="nombre" class="form-control mb-2" placeholder="Nombre">
+    <input [(ngModel)]="ciudad" class="form-control mb-2" placeholder="Ciudad">
+    <input [(ngModel)]="precio" type="number" class="form-control mb-2" placeholder="Precio">
+
+    <button class="btn btn-success" (click)="editarServicio()">
+        Guardar cambios
+    </button>
+</div>
