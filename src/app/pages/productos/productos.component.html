@@ -1,0 +1,11 @@
+@if ( productos | async; as productos ) {
+@for(producto of productos.servicio_medico; track producto){
+<div class="card">
+    <div class="card-header">{{producto.nombre}}</div>
+    <div class="card-body"> <img src={{producto.info.imagen}} width="200px"/> </div>
+    <br/>
+    <button> Agregar </button>
+    <div class="card-footer">{{producto.info.precio}}</div>
+</div>
+}
+}
